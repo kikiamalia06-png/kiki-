@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tugas Table</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#f2f2f2;
+}
+
+table{
+    border-collapse:collapse;
+    background:white;
+}
+
+td{
+    border:1px solid black;
+    width:80px;
+    height:35px;
+    text-align:center;
+    vertical-align:middle;
+}
+
+.biru{
+    background:blue;
+    color:white;
+    width:220px;
+    font-style:italic;
+}
+
+.merah{
+    background:red;
+    color:white;
+    font-weight:bold;
+}
+
+.oranye{
+    background:orange;
+    font-weight:bold;
+}
+
+.hijau{
+    background:green;
+    color:white;
+    font-weight:bold;
+}
+
+.kuning{
+    background:yellow;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<table>
+    <tr>
+        <td>Jika</td>
+        <td colspan="2" class="merah">Kau</td>
+        <td>tak</td>
+        <td>tahu</td>
+    </tr>
+
+    <tr>
+        <td rowspan="5" class="biru">
+            you can do it, as always
+        </td>
+        <td colspan="2" class="oranye">mau</td>
+        <td></td>
+        <td>kemana,</td>
+    </tr>
+
+    <tr>
+        <td>kau</td>
+        <td>tak</td>
+        <td>akan</td>
+        <td>kemana-</td>
+    </tr>
+
+    <tr>
+        <td colspan="3" class="hijau">mana</td>
+        <td rowspan="3" class="kuning">bisa gagal</td>
+    </tr>
+
+    <tr>
+        <td>yang</td>
+        <td><b>berencana</b></td>
+        <td>saja</td>
+    </tr>
+
+    <tr>
+        <td>apalagi</td>
+        <td>yang</td>
+        <td>tidak</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
